@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pili Pili - Relax and Dine in Kigali</title>
+    <link rel="stylesheet" href="css/pilipili.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Kigali Guide</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="memorial.html">Memorial</a></li>
+                <li><a href="fazenda.html">Fazenda</a></li>
+                <li><a href="pilipili.html" class="active">Pili Pili</a></li>
+                <li><a href="market.html">Market</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner">
+            <h1>Pili Pili Kibagabaga</h1>
+            <p>The best pizza, pool, and panoramic views of Kigali.</p>
+        </section>
+
+        <section class="menu-audio">
+            <div class="menu-list">
+                <h2>Our Popular Dishes</h2>
+                <ul>
+                    <li>Wood-fired Margherita Pizza</li>
+                    <li>Grilled Tilapia with Chips</li>
+                    <li>Beef Brochettes</li>
+                    <li>Vegetarian Lasagna</li>
+                    <li>Pili Pili Special Salad</li>
+                </ul>
+            </div>
+            <div class="audio-player">
+                <h2>Vibe with Us</h2>
+                <p>Listen to the relaxing, slow chill-out music at our pool:</p>
+                <audio controls>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </section>
+
+        <section class="reservation">
+            <div class="reservation-form">
+                <h2>Book a Table</h2>
+                <form action="#">
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="res-name">Full Name</label>
+                            <input type="text" id="res-name" required>
+                        </div>
+                        <div class="field">
+                            <label for="res-date">Date</label>
+                            <input type="date" id="res-date" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="res-guests">Number of Guests</label>
+                            <input type="number" id="res-guests" min="1" max="20" required>
+                        </div>
+                        <div class="field">
+                            <label for="res-time">Time</label>
+                            <input type="time" id="res-time" required>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="res-notes">Special Requests</label>
+                        <textarea id="res-notes" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="res-btn">Confirm Reservation</button>
+                </form>
+            </div>
+            <div class="res-image">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=600" alt="Pili Pili Ambience">
+            </div>
+        </section>
+
+        <div class="back-link">
+            <a href="index.html">&larr; Back to Home</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Visit Kigali. All rights reserved.</p>
+    </footer>
+</body>
+</html>
